@@ -8,6 +8,7 @@
 ![SUMO](https://img.shields.io/badge/SUMO-1.29-1e3a5f?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-stdio%20%C3%97%203-ff6b35?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-WebSocket-a0c4e8?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-4a90d9?style=flat-square)
 
 </div>
 
@@ -68,6 +69,14 @@ python -m venv .venv
 ## 🔐 隐私说明
 
 网页「设置」中保存的大模型 API Key 与个人路径仅写入本地 `config/app_config.json`，该文件已加入 `.gitignore`，不会随代码提交到 Git 仓库。
+
+## 📄 开源协议
+
+本项目代码采用 **[MIT License](LICENSE)** 开源，可自由使用、修改与分发（保留版权声明即可）。
+
+第三方组件说明：
+- **Leaflet**（已内置在 `frontend/vendor/leaflet/`）：遵循 BSD-2-Clause 协议（许可文件已随附在该目录下）。
+- **Eclipse SUMO**：遵循 EPL-2.0 协议，仅作为外部独立仿真程序通过命令行/TraCI 调用，其二进制不包含在本仓库中，请从官方渠道获取。
 
 ## 🙏 致谢
 
