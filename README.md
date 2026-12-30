@@ -136,6 +136,14 @@ python -m venv .venv
 
 > **安全提示**：你在网页「设置」中保存的 API Key 和个人路径，都写入本地文件 `config/app_config.json`。该文件已写入 `.gitignore`，**不会被 Git 追踪或提交到 GitHub**。推送前也建议执行 `git status` 复查确认它不在待提交列表中。
 
+### 重新部署 / 换电脑 / 重新 clone 后如何快速配回配置
+
+`config/app_config.json` 属于个人私密配置，不随仓库分发。如果你以后换了电脑或重新 clone 了本项目，按以下任一方式即可配回：
+
+- **方式 A（最简单，推荐）**：启动平台后打开网页右上角 **「设置」**，把大模型 `base_url`、`api_key`、`model` 和 SUMO 路径按原值填好保存即可，程序会自动创建 `config/app_config.json`。
+- **方式 B（手动写文件）**：参考仓库里的 `config/app_config.example.json` 的完整字段结构，**另存为** `config/app_config.json` 并填入自己的 `api_key` 与路径（注意不要直接修改或提交 `app_config.example.json` 再 push 上去泄露 Key）。仓库 `.gitignore` 已确保 `app_config.json` 永远不会被误提交。
+- **方式 C（保留你自己的本地私密备份）**：平时可将 `config/app_config.json` 复制到项目目录之外的安全位置（如自己的云盘或私有 U 盘）保存；恢复时把其中的 `llm` 段和 `sumo` 段拷回新环境的 `config/app_config.json` 即可（MCP 的绝对路径请保持新环境程序自动生成的值，不要照搬旧电脑的盘符路径）。
+
 ---
 
 ## 日常使用流程与说明
