@@ -4,6 +4,9 @@
 
 **基于 MCP 与大模型的全网页 SUMO 交通仿真工作台 —— 从地图框选到仿真分析，无需打开 SUMO GUI**
 
+🌐 **本项目为完全开源项目（Fully Open Source）**：所有前后端源码、三个 MCP 服务与核心算法全部开放，基于 MIT 协议可自由学习、使用、修改与二次分发。
+
+![Open Source](https://img.shields.io/badge/Open_Source-100%25-ff6b35?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-4a90d9?style=flat-square)
 ![SUMO](https://img.shields.io/badge/SUMO-1.29-1e3a5f?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-stdio%20%C3%97%203-ff6b35?style=flat-square)
@@ -72,7 +75,7 @@ python -m venv .venv
 
 ## 📄 开源协议
 
-本项目代码采用 **[MIT License](LICENSE)** 开源，可自由使用、修改与分发（保留版权声明即可）。
+本项目是**完全开源（Fully Open Source）**项目：仓库包含全部前后端源码与三个 MCP 服务的完整实现（不区分开源版/闭源版，无商业功能阉割），采用 **[MIT License](LICENSE)** 协议授权，任何人都可以免费获取、运行、修改并二次分发（保留版权声明即可）。
 
 第三方组件说明：
 - **Leaflet**（已内置在 `frontend/vendor/leaflet/`）：遵循 BSD-2-Clause 协议（许可文件已随附在该目录下）。
