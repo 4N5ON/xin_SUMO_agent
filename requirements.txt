@@ -1,0 +1,10 @@
+mcp>=1.20.0,<2.0.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+openai>=1.50.0
+python-multipart>=0.0.9
+sumolib==1.29.0
+traci==1.29.0
+websockets>=13.0
+psutil>=5.9.0

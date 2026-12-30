@@ -1,0 +1,28 @@
+# ---------- 本地私密配置（含 API Key 与个人绝对路径，严禁提交） ----------
+config/app_config.json
+
+# ---------- 第三方 SUMO 二进制（体积较大，按 README 自行放置或配置路径） ----------
+runtime/
+
+# ---------- 运行时数据（地图 OSM/截图、仿真结果、版本快照、日志） ----------
+data/
+
+# ---------- Python 环境 & 缓存 ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---------- 系统与临时文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+*.log
+statistics.xml
+summary.xml
+tripinfo.xml
+edgedata.xml
